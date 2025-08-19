@@ -1,0 +1,78 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header styling */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e3a8a; /* navy-blue */
+    padding: 15px 40px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo a {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Navigation links */
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.main-nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Buttons */
+.login-btn, .register-btn, .dashboard-btn, .logout-btn {
+    font-weight: bold;
+}
+
+.register-btn {
+    background: #facc15; /* yellow */
+    color: #1e3a8a;
+}
+
+.register-btn:hover {
+    background: #eab308;
+}
+
+.dashboard-btn {
+    background: #16a34a; /* green */
+    color: white;
+}
+
+.dashboard-btn:hover {
+    background: #15803d;
+}
+
+.logout-btn {
+    background: #dc2626; /* red */
+    color: white;
+}
+
+.logout-btn:hover {
+    background: #b91c1c;
+}
